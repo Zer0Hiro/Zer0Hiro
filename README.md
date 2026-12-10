@@ -52,17 +52,7 @@ I believe the best way to learn something is to **build a tool for it**.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
-</p>
-
----
-
-### `> cloc ~`
-
-<div align="center">
-  <a href="https://github.com/Zer0Hiro?tab=repositories">
-    <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zer0Hiro&layout=compact&card_width=800&langs_count=8&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=8B949E&custom_title=Code%20by%20language" alt="Code by language"/>
-  </a>
-</div>
+</p> 
 
 ---
 
