@@ -1,65 +1,13 @@
-<div align="center">
+# Dmitry
 
-# Hi, I'm Dmitry 👋
+I'm a third-year software engineering student. Most of what's here started as a tool for something I was trying to learn. I write Rust, C, Python and JavaScript.
 
-<a href="https://github.com/Zer0Hiro">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Software+Engineering+Student;Systems+%C2%B7+Embedded+%C2%B7+Web;Building+tools+to+learn+things" alt="Typing SVG" />
-</a>
+I'm open to student and junior roles. Find me on [LinkedIn](https://www.linkedin.com/in/dchyb/).
 
-<p>
-  <a href="https://www.linkedin.com/in/dchyb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+### `ls ~/projects`
 
-</div>
-
----
-
-### `> whoami`
-
-3rd-year **Software Engineering** student who enjoys working across the stack,
-from **low-level C** and **embedded systems** to **full-stack web apps**.
-I believe the best way to learn something is to **build a tool for it**.
-
-🔭 Open to student / junior software engineering positions
-
----
-
-### `> ls ~/projects`
-
-| Project | What it does | Tech |
-|:--|:--|:--|
-| 🎵 **[JAM Web Edition](https://github.com/Zer0Hiro/JAM-web-edition)** <br> 🏆 *1st Place, Hackathon* | Browser IDE for writing music as code: live playback, ESP32 flashing, lessons and an AI tutor | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?logo=espressif&logoColor=white) |
-| ⚙️ **[JAM DSL Compiler](https://github.com/Zer0Hiro/JAM-DSL-Compiler)** | Compiles `.jam` notation to C++ for ESP32/Arduino or exports a WAV preview | ![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black) ![Arduino](https://img.shields.io/badge/-Arduino-00878F?logo=arduino&logoColor=white) |
-| 🔢 **[EquationParser](https://github.com/Zer0Hiro/EquationParser)** | Shunting-yard + RPN expression evaluator with variables and ASCII visualization | ![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black) |
-| 🍔 **[OrderHub](https://github.com/Zer0Hiro/OrderHub)** | Dashboard tracking orders from Wolt, 10bis, Mishloha and manual entries | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
-
-> **JAM** is a full music-programming ecosystem built from scratch: chord notation, multi-instrument `PATTERN` grids, Mozzi 2.0 synthesis and bilingual lessons (EN/HE).
-
----
-
-### `> cat skills.txt`
-
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
-</p> 
-
----
-
-<div align="center">
-
-*"The best documentation is a working demo."*
-
-![Profile views](https://komarev.com/ghpvc/?username=Zer0Hiro&color=2F81F7&style=flat-square)
-
-</div>
+- **[VisualCraft](https://github.com/Zer0Hiro/VisualCraft)** is a native diagram editor written in Rust. It draws 79 diagram types, including UML, BPMN, ERD and C4, and it works with Mermaid, PlantUML, draw.io and Visual Paradigm `.vpp` files. It runs on Windows and Linux.
+- **[JAM Web Edition](https://github.com/Zer0Hiro/JAM-web-edition)** is a browser editor for JAM, a small language for writing music as code. It plays your song in the browser and flashes it to an ESP32. It won 1st place at a hackathon.
+- **[JAM DSL Compiler](https://github.com/Zer0Hiro/JAM-DSL-Compiler)** is the compiler behind JAM. It is written in Python and turns `.jam` files into Mozzi C++ for ESP32 and Arduino, or renders them to WAV.
+- **[EquationParser-3D](https://github.com/Zer0Hiro/EquationParser-3D)** takes an inequality over `x`, `y` and `z` and draws the 3D shape it describes. It is plain C with a shunting-yard parser, and it is a fork of [JacoobJacoob/EquationParser](https://github.com/JacoobJacoob/EquationParser).
+- **[ClaudeSkills](https://github.com/Zer0Hiro/ClaudeSkills)** holds Claude Code skills I wrote. One turns an assignment into a short guide. Another edits Visual Paradigm `.vpp` files without opening Visual Paradigm.
