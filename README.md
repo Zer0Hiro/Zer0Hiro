@@ -63,19 +63,6 @@
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td width="180" align="center" valign="middle">
-      <a href="https://github.com/Zer0Hiro/ClaudeSkills"><img src="https://cdn.simpleicons.org/claude/D97757" width="88" alt="Claude"></a>
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/Zer0Hiro/ClaudeSkills">ClaudeSkills</a></h3>
-      <p>ClaudeSkills holds the Claude Code skills I wrote. One skill turns an assignment into a short guide. Another edits Visual Paradigm <code>.vpp</code> files without opening Visual Paradigm.</p>
-      <p><a href="https://github.com/Zer0Hiro/ClaudeSkills/tree/main/skills/tldr4me">Assignment guide skill</a> · <a href="https://github.com/Zer0Hiro/ClaudeSkills/tree/main/skills/vpp">Visual Paradigm skill</a></p>
-      <p><sub>Python · Claude Code</sub></p>
-    </td>
-  </tr>
-</table>
 
 ---
 
