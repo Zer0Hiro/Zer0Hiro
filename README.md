@@ -1,7 +1,7 @@
 <h1 align="center">Dmitry</h1>
 
 <p align="center">
-  I'm a third-year software engineering student. When I want to understand something, I build a tool for it. Most of the projects below started that way. I'm open to student and junior roles.
+  I'm a third-year software engineering student. These are the projects I've built so far.
 </p>
 
 <p align="center">
