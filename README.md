@@ -50,8 +50,11 @@
       <p><sub>Python · C++ output · WAV output</sub></p>
     </td>
   </tr>
+</table>
+
+<table width="100%">
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <h3><a href="https://github.com/Zer0Hiro/EquationParser-3D">EquationParser-3D</a></h3>
       <p align="center"><a href="https://github.com/Zer0Hiro/EquationParser-3D"><img src="https://raw.githubusercontent.com/Zer0Hiro/EquationParser-3D/main/assets/demo.gif" width="80%" alt="EquationParser-3D drawing a 3D shape from an inequality"></a></p>
       <p>You give EquationParser-3D an inequality over <code>x</code>, <code>y</code> and <code>z</code>, and it draws the 3D shape. It is written in C.</p>
