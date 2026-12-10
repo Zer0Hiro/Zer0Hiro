@@ -32,19 +32,29 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" align="center">
       <a href="https://jam-web-edition.vercel.app"><img src="https://raw.githubusercontent.com/Zer0Hiro/JAM-web-edition/master/assets/jam-banner.svg" width="100%" alt="JAM: write JAM code, hear it in the browser, upload it to ESP32 hardware"></a>
-      <h3><img src="https://raw.githubusercontent.com/Zer0Hiro/JAM-web-edition/master/public/logo.svg" width="32" height="32" align="middle" alt="">&nbsp; <a href="https://github.com/Zer0Hiro/JAM-web-edition">JAM Web Edition</a>&nbsp; <img src="https://img.shields.io/badge/Hackathon-1st%20place-f5b301?style=flat" align="middle" alt="Hackathon, 1st place"></h3>
-      <p>JAM is a small language for writing music as code. JAM Web Edition is its browser editor. It plays your song and flashes it to an ESP32.</p>
-      <p><sub>JavaScript · ESP32 · <a href="https://jam-web-edition.vercel.app">Open the editor ↗</a></sub></p>
-      <h3><img src="https://raw.githubusercontent.com/Zer0Hiro/JAM-DSL-Compiler/main/docs/static/img/logo.svg" width="32" height="32" align="middle" alt="">&nbsp; <a href="https://github.com/Zer0Hiro/JAM-DSL-Compiler">JAM DSL Compiler</a></h3>
-      <p>JAM DSL Compiler is the compiler behind JAM. It turns <code>.jam</code> files into C++ for ESP32 and Arduino, or renders them to WAV.</p>
-      <p><sub>Python · <a href="https://zer0hiro.github.io/JAM-DSL-Compiler/">Documentation ↗</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/Zer0Hiro/JAM-web-edition/master/public/logo.svg" width="40" height="40" align="middle" alt="">&nbsp; <a href="https://github.com/Zer0Hiro/JAM-web-edition">JAM Web Edition</a>&nbsp; <img src="https://img.shields.io/badge/Hackathon-1st%20place-f5b301?style=flat" align="middle" alt="Hackathon, 1st place"></h3>
+      <p>JAM is a small language for writing music as code. JAM Web Edition is its browser editor. It plays your song and flashes it to an ESP32. It won 1st place at a hackathon.</p>
+      <p><a href="https://jam-web-edition.vercel.app">Open the editor ↗</a></p>
+      <p><sub>JavaScript · Runs in the browser · ESP32</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Zer0Hiro/EquationParser-3D"><img src="https://raw.githubusercontent.com/Zer0Hiro/EquationParser-3D/main/assets/demo.gif" width="100%" alt="EquationParser-3D drawing a 3D shape from an inequality"></a>
+      <h3><img src="https://raw.githubusercontent.com/Zer0Hiro/JAM-DSL-Compiler/main/docs/static/img/logo.svg" width="40" height="40" align="middle" alt="">&nbsp; <a href="https://github.com/Zer0Hiro/JAM-DSL-Compiler">JAM DSL Compiler</a></h3>
+      <p>JAM DSL Compiler is the compiler behind JAM. It turns <code>.jam</code> files into C++ for ESP32 and Arduino. It can also render a song to a WAV file.</p>
+      <p><a href="https://zer0hiro.github.io/JAM-DSL-Compiler/">Documentation ↗</a></p>
+      <p><sub>Python · C++ output · WAV output</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/Zer0Hiro/EquationParser-3D">EquationParser-3D</a></h3>
-      <p>You give EquationParser-3D an inequality over <code>x</code>, <code>y</code> and <code>z</code>, and it draws the 3D shape.</p>
+      <p align="center"><a href="https://github.com/Zer0Hiro/EquationParser-3D"><img src="https://raw.githubusercontent.com/Zer0Hiro/EquationParser-3D/main/assets/demo.gif" width="80%" alt="EquationParser-3D drawing a 3D shape from an inequality"></a></p>
+      <p>You give EquationParser-3D an inequality over <code>x</code>, <code>y</code> and <code>z</code>, and it draws the 3D shape. It is written in C.</p>
       <p><sub>C · 3D rendering</sub></p>
     </td>
   </tr>
