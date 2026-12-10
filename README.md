@@ -96,8 +96,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Zer0Hiro&hide_border=true&theme=github-dark-blue&background=0D1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Zer0Hiro&hide_border=true">
-    <img src="https://streak-stats.demolab.com?user=Zer0Hiro&hide_border=true" alt="GitHub contribution streak for Zer0Hiro">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Zer0Hiro&hide_border=true&dates=00000000&theme=github-dark-blue&background=0D1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Zer0Hiro&hide_border=true&dates=00000000">
+    <img src="https://streak-stats.demolab.com?user=Zer0Hiro&hide_border=true&dates=00000000" alt="GitHub contribution streak for Zer0Hiro">
   </picture>
 </p>
