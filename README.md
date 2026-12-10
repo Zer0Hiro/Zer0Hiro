@@ -1,11 +1,8 @@
 # Dmitry
 
-I'm a third-year software engineering student. When I want to understand something, I build a tool for it. Most of the projects below started that way.
+I write ![C](https://img.shields.io/badge/C-555?style=flat-square&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-555?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-555?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-555?style=flat-square&logo=rust&logoColor=white)
 
-![C](https://img.shields.io/badge/C-555?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-555?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-555?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-555?style=flat-square&logo=rust&logoColor=white)
+I'm a third-year software engineering student. When I want to understand something, I build a tool for it. Most of the projects below started that way.
 
 I'm open to student and junior roles. Find me on [LinkedIn](https://www.linkedin.com/in/dchyb/).
 
