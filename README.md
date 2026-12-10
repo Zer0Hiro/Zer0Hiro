@@ -31,18 +31,6 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/Zer0Hiro/VisualCraft">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zer0Hiro/VisualCraft/main/docs/screenshots/dark-mode.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zer0Hiro/VisualCraft/main/docs/screenshots/class-diagram.png">
-      <img src="https://raw.githubusercontent.com/Zer0Hiro/VisualCraft/main/docs/screenshots/class-diagram.png" width="96%" alt="A class diagram open in VisualCraft">
-    </picture>
-  </a>
-  <br>
-  <sub>A class diagram open in <a href="https://github.com/Zer0Hiro/VisualCraft">VisualCraft</a>.</sub>
-</p>
-
-<p align="center">
   <a href="https://jam-web-edition.vercel.app"><img src="https://raw.githubusercontent.com/Zer0Hiro/JAM-web-edition/master/assets/jam-banner.svg" width="100%" alt="JAM: write JAM code, hear it in the browser, upload it to ESP32 hardware"></a>
 </p>
 
