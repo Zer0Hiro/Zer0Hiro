@@ -1,6 +1,6 @@
 # Dmitry
 
-I'm a third-year software engineering student. Most of what's here started as a tool for something I was trying to learn. I write Rust, C, Java, Python and JavaScript.
+I write C, Java, Python and Rust. I'm a third-year software engineering student, and most of what's here started as a tool for something I was trying to learn.
 
 I'm open to student and junior roles. Find me on [LinkedIn](https://www.linkedin.com/in/dchyb/).
 
